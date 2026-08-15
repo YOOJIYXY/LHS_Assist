@@ -1,0 +1,16 @@
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+ipch/
+
+# 构建产物
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.log
+*.tlog/
